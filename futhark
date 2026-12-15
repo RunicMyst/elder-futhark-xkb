@@ -21,12 +21,12 @@ xkb_symbols "basic" {
     key <AD10> { [ U16C8, P ] };
     key <AD01> { [ U16C7, Q ] };
     key <AD04> { [ U16B1, R ] };
-    key <AC02> { [ U16CA, S ] };
+    key <AC02> { [ U16CB, S ] };
     key <AD05> { [ U16CF, T ] };
     key <AD07> { [ U16A2, U ] };
     key <AB04> { [ U16A2, V ] };
     key <AD02> { [ U16B9, W ] };
-    key <AB02> { [ U16DC, X ] };
+    key <AB02> { [ U16DD, X ] };
     key <AD06> { [ U16C3, Y ] };
     key <AB01> { [ U16C9, Z ] };
 };

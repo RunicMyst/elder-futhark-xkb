@@ -7,6 +7,8 @@ This maps all 26 Latin keys to the 24 runes of the Elder Futhark, using true Uni
 
 `u`/`v` share Uruz, and `j`/`y` share Jera — both historically justified, since early runic Uruz covered u/v/w sounds, and Jera's phonetic value is closer to English "y" than "j".
 
+Two of the runes have more than one Unicode codepoint for what is the same letter, differing only in the shape drawn. This layout uses **U+16CB ᛋ** for `s` and **U+16DD ᛝ** for `x`. If you prefer the other forms, **U+16CA ᛊ** and **U+16DC ᛜ**, change those two lines in `futhark` — nothing else depends on them.
+
 ## Requirements
 - Linux with X11 or XWayland support (most desktop environments)
 - A font that supports Unicode Runic characters, e.g. [BabelStone Runic Elder Futhark](https://www.babelstone.co.uk/Fonts/ElderFuthark.html) (free, SIL Open Font License)
@@ -75,11 +77,11 @@ This maps all 26 Latin keys to the 24 runes of the Elder Futhark, using true Uni
 | p | ᛈ | Perthro |
 | q | ᛇ | Eihwaz |
 | r | ᚱ | Raidho |
-| s | ᛊ | Sowilo |
+| s | ᛋ | Sowilo |
 | t | ᛏ | Tiwaz |
 | u / v | ᚢ | Uruz |
 | w | ᚹ | Wunjo |
-| x | ᛜ | Ingwaz |
+| x | ᛝ | Ingwaz |
 | z | ᛉ | Algiz |
 
 ## License
